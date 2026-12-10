@@ -3,7 +3,7 @@
 * Plugin Name: Pulp Gallery
 * Description: A lightweight, fast gallery plugin for displaying images attached to posts on PulpCovers.com
 * Plugin URI: https://github.com/pulpcovers/pulp-gallery
-* Version: 1.3.0
+* Version: 1.3.3
 * Author: PulpCovers
 * Author URI: https://pulpcovers.com
 * License: GPLv2 or later
